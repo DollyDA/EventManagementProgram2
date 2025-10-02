@@ -1,0 +1,8 @@
+<html>
+<head><title>Home</title></head>
+<body>
+<h2>Welcome to EventPlannerEase</h2>
+<p>Your one-stop solution to manage and book events.</p>
+<a href="/register">Register</a> | <a href="/login">Login</a>
+</body>
+</html>
